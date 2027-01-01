@@ -16,8 +16,15 @@ SimplePagination provides a memory efficient extension methods for IQueryable an
 
 ## Installation
 
-Install the package via NuGet Package Manager or via .NET CLI: 
+With the .NET CLI:
+
 ```bash
+dotnet add package Marinos33.SimplePagination
+```
+
+Or in the Package Manager Console of Visual Studio:
+
+```powershell
 Install-Package Marinos33.SimplePagination
 ```
 
