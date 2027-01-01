@@ -8,13 +8,13 @@
     <Title>SimplePagination</Title>
     <Authors>Marinos33</Authors>
     <Company />
-    <Description>A Nuget package for .NET which allows you to use a simple but efficient pagination operation for a list of data using method extension</Description>
+    <Description>Lightweight pagination for .NET: ToPaginatedList and ToPaginatedListAsync extension methods for IQueryable, IEnumerable and Entity Framework Core.</Description>
     <PackageProjectUrl>https://github.com/Marinos33/SimplePagination</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <AssemblyName>Marinos33.SimplePagination</AssemblyName>
 	<PackageLicenseExpression>MIT</PackageLicenseExpression>
 	<RepositoryUrl>https://github.com/Marinos33/SimplePagination</RepositoryUrl>
-	<PackageTags>EntityFramework; Pagination; Query; Extension</PackageTags>
+	<PackageTags>pagination;paging;paginated-list;entity-framework-core;efcore;linq;iqueryable;ienumerable;extension-methods</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
